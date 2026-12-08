@@ -280,6 +280,19 @@ select { appearance: none; padding-right: 2rem; background-image: linear-gradien
 textarea { resize: vertical; }
 .form-status:empty { display: none; }
 .footer { min-height: 5rem; flex-wrap: wrap; padding-block: .65rem; color: var(--muted); font-size: .875rem; }
+.footer-legal { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+.footer-legal a { text-decoration: underline; text-underline-offset: .2em; }
+.legal-main { max-width: 53rem; padding-block: clamp(3rem, 7vw, 6rem); }
+.legal-main h1 { margin: .25rem 0 1rem; line-height: 1.1; }
+.legal-main .legal-intro { font-size: 1.15rem; color: var(--muted); }
+.legal-main h2 { margin: 2.4rem 0 .55rem; font-size: 1.45rem; line-height: 1.2; }
+.legal-main h3 { margin: 1.5rem 0 .4rem; font-size: 1.1rem; }
+.legal-main p, .legal-main ul { margin-block: .7rem; }
+.legal-main li + li { margin-top: .45rem; }
+.legal-main a { color: #075e3d; text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+.legal-toc { background: #f1f7f2; border-radius: .75rem; padding: 1.25rem 1.5rem; margin-block: 2rem; }
+.legal-toc ul { columns: 2; padding-left: 1.2rem; }
+@media (max-width: 35rem) { .legal-toc ul { columns: 1; } }
 .floating-contact { display: none; }
 @media (max-width: 43.999rem) {
   html { scroll-padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
